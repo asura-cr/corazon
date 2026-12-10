@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
+<html lang="en" data-theme="dark" class="js"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Corazón AI</title>
@@ -115,13 +113,12 @@ footer{padding:36px 0 64px;border-top:1px solid var(--line);color:var(--mute);fo
 
 <section class="hero" id="top">
   <div class="wrap" style="width:100%">
-    <div class="meta"><span>SmartCare AI</span><span>MASE 2026</span><span>Gulf Asian English School, Sharjah</span></div>
+    <div class="meta"><span>SmartCare AI</span><span>MASE 2026</span></div>
     <h1>Corazón<span>AI</span></h1>
   </div>
-  <canvas id="ecg" aria-label="Animated heartbeat trace"></canvas>
+  <canvas id="ecg" aria-label="Animated heartbeat trace" width="1081" height="280"></canvas>
   <div class="wrap low" style="width:100%">
     <p>Phone based heart sound screening with on device AI.</p>
-    <div class="meta"><span>[Student names]</span><span>Grade [ ]</span></div>
   </div>
 </section>
 
@@ -173,8 +170,8 @@ footer{padding:36px 0 64px;border-top:1px solid var(--line);color:var(--mute);fo
 
 <section id="how"><div class="wrap">
   <p class="tag rv"><b>05</b> / How it works</p>
-  <div class="stepper rv" id="flow"></div>
-  <p class="detail rv" id="detail" aria-live="polite"></p>
+  <div class="stepper rv" id="flow"><button class="stp" type="button" aria-pressed="true"><i>01</i><b>Record</b><small>Phone mic</small></button><button class="stp" type="button" aria-pressed="false"><i>02</i><b>Clean</b><small>25 to 400 Hz</small></button><button class="stp" type="button" aria-pressed="false"><i>03</i><b>Check</b><small>Quality gate</small></button><button class="stp" type="button" aria-pressed="false"><i>04</i><b>Stage 1</b><small>Normal or abnormal</small></button><button class="stp" type="button" aria-pressed="false"><i>05</i><b>Stage 2</b><small>Valve pattern</small></button></div>
+  <p class="detail rv" id="detail" aria-live="polite">The user holds the phone against the chest for about 10 seconds.</p>
   <p class="note">Audio is cut into overlapping 5 second windows and the results are averaged.</p>
 </div></section>
 
@@ -261,5 +258,6 @@ at(T[4],function(){log[4].className="done";ring.className="ring";ring.textConten
 b1.addEventListener("click",function(){go(false)});b2.addEventListener("click",function(){go(true)});
 })();
 </script>
-</body>
-</html>
+
+
+</body></html>
